@@ -1,0 +1,24 @@
+# phalanxduel/homebrew-tap
+
+Homebrew tap for [Phalanx Duel](https://github.com/phalanxduel/phalanxduel).
+
+**Status: alpha.** Both packages install unnotarized, ad-hoc signed builds.
+
+## Install
+
+```bash
+brew tap phalanxduel/tap
+
+# Go CLI client (builds from source)
+brew install duel-cli
+
+# Native macOS GUI client
+brew install --cask phalanx-duel-client
+```
+
+## Contents
+
+- `Formula/duel-cli.rb` — builds [`clients/go/duel-cli`](https://github.com/phalanxduel/phalanxduel/tree/main/clients/go/duel-cli)
+  from the tagged release source tarball via `go build`.
+- `Casks/phalanx-duel-client.rb` — installs the pre-built, ad-hoc-signed `.app`
+  from [phalanxduel/game-swiftui](https://github.com/phalanxduel/game-swiftui) releases.
