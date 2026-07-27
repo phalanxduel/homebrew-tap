@@ -1,8 +1,8 @@
 class DuelCli < Formula
   desc "Interactive Go TUI client for Phalanx Duel"
   homepage "https://github.com/phalanxduel/phalanxduel"
-  url "https://github.com/phalanxduel/phalanxduel/archive/refs/tags/clients/go/duel-cli/v0.1.1.tar.gz"
-  sha256 "f3ce09e9f58fae7d9fae18621b90b5193a798025a1bdf43eb7e24cdc876d809a"
+  url "https://github.com/phalanxduel/phalanxduel/archive/refs/tags/clients/go/duel-cli/v0.1.3.tar.gz"
+  sha256 "bc564950055f980059605c84645d0d360a4e677e3c9a4a53654d0ff49cffb581"
   license "AGPL-3.0-or-later"
 
   depends_on "go" => :build
