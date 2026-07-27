@@ -8,6 +8,7 @@ Homebrew tap for [Phalanx Duel](https://github.com/phalanxduel/phalanxduel).
 
 ```bash
 brew tap phalanxduel/tap
+brew trust phalanxduel/tap  # required once — Homebrew blocks unrecognized taps by default
 
 # Go CLI client (builds from source)
 brew install duel-cli
