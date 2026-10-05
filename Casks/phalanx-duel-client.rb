@@ -4,20 +4,18 @@ cask "phalanx-duel-client" do
 
   url "https://github.com/phalanxduel/game-swiftui/releases/download/v#{version}/PhalanxDuelClient-v#{version}-macOS.zip"
   name "Phalanx Duel"
-  desc "Native macOS client for Phalanx Duel"
+  desc "Native client for Phalanx Duel"
   homepage "https://github.com/phalanxduel/game-swiftui"
+
+  depends_on :macos
 
   app "PhalanxDuelClient.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                    args: ["-cr", "#{appdir}/PhalanxDuelClient.app"],
-                    sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/PhalanxDuelClient.app"]
   end
 
-  zap trash: [
-    "~/Library/Preferences/com.phalanxduel.PhalanxDuelClient.plist",
-  ]
+  zap trash: "~/Library/Preferences/com.phalanxduel.PhalanxDuelClient.plist"
 
   caveats <<~EOS
     This is an ALPHA build: ad-hoc signed, not notarized by Apple, and not
